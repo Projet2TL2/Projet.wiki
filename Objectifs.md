@@ -1,4 +1,4 @@
-Objectifs : 
+# Objectifs : 
 
 Pour appliquer les connaissances acquises pendant le cours de programmation en Java, nous avons comme objectif de programmer un jeu. Il s’agit du jeu « Bataille navale » alias « toucher-couler » .
 
