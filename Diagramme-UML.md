@@ -1,1 +1,1 @@
-version finale dudiagramme UML du projet : 
+version finale du diagramme UML du projet : 
