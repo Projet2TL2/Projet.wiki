@@ -1,3 +1,3 @@
 version finale du diagramme UML du projet : 
 
-![uml](file:///C:/Users/he201577/Desktop/uml/umlMVC.png)
+![uml](https://github.com/Projet2TL2/Diagram-UML/blob/master/umlMVC.png)
