@@ -1,1 +1,14 @@
 # Evolution du projet
+Nous avons commencer par créer la classe joueur, la classe principale de notre programme. Nous avons ensuite instancier les différente classe attaques et bateau.
+Nous nous sommes très vite rendu compte que notre manière de travailler n'était pas optimal. Nous avons supprimer les classes superflues. L'UML de départ n'étant plus adapté à notre projet nous avons du le refaire.
+
+Au cours de notre projet nous avons directement implémenté la javadoc et nous avons ..
+
+ 
+La première version du programme présenter à notre professeur étais sur console. (voir branche code console). Cette version devais être fonctionnel même si elle ne reprenais pas encore toute les fonction de notre programme final.
+
+ A partir du tp 7 nous avons commencer a travailler en MVC. nous avons commencer a comprendre également l'utilisation des JPanel et notre interface commencais a ressembler a celle d'un vrai bataille navale.
+
+A partir du tp9 nous avons été introduit au socket. ...
+
+
