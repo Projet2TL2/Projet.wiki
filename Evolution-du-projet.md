@@ -4,11 +4,14 @@ Nous nous sommes très vite rendu compte que notre manière de travailler n'éta
 
 Au cours de notre projet nous avons directement implémenté la javadoc et nous avons ..
 
- 
+Nous avons assez rapidement mis de coté certain point repris dans notre cahier des charges au vu de la quantité de travail déjà présente pour la réalisation d'un bataille navale plus classique.
+
+### écheance n°1 
 La première version du programme présenter à notre professeur étais sur console. (voir branche code console). Cette version devais être fonctionnel même si elle ne reprenais pas encore toute les fonction de notre programme final.
 
  A partir du tp 7 nous avons commencer a travailler en MVC. nous avons commencer a comprendre également l'utilisation des JPanel et notre interface commencais a ressembler a celle d'un vrai bataille navale.
 
-A partir du tp9 nous avons été introduit au socket. ...
-
+Nous devions également ajouter à notre projet une couche réseau ou une db. 
+A partir du tp9 nous avons été introduit au socket.  
+### écheance n°2
 
