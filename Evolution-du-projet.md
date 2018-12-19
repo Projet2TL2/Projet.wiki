@@ -13,6 +13,7 @@ La première version du programme présenter à notre professeur étais sur cons
 
 Nous avons passer beaucoup de temps à améliorer notre interface graphique pour la rendre la plus attractive possible.
 
+
 Nous devions également ajouter à notre projet une couche réseau ou une db. 
 A partir du tp9 nous avons été introduit au socket.
 
