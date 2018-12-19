@@ -1,6 +1,8 @@
 ### Différentes étapes de l'installation de l'application : 
 1.Télécharger l'ensemble du code fournit
+
 2.Ouvrez le fichier .jar 
+
 3.A vous de jouer
 ### Commencer à jouer : 
 Première étape, cliquer sur le bouton placer bateaux, vous devrez ensuite introduire l'orientation de votre bateau ainsi que la colonne et la ligne que vous voulez.
