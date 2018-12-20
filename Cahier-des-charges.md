@@ -13,7 +13,7 @@ Nous désirons mettre en place une application qui permettra de jouer à bataill
 # Spécification technique : 
 
 ## Outils utilisés  :  
-1. Eclipse
+1.Eclipse
 
 2.Documentation cours + internet .
 
