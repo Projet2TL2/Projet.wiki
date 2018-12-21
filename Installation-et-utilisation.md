@@ -7,14 +7,17 @@
 3.A vous de jouer
 
 ### Commencer à jouer : 
-Première étape, choix du mode de jeu; joueur vs ordi, joueur vs joueur en local, joueur vs joueur en réseau.
-
-Deuxième étape, cliquer sur le bouton placer bateaux, vous devrez ensuite introduire l'orientation de votre bateau ainsi que la colonne et la ligne que vous voulez.
-
-Troisième étape, une fois tous les bateaux placés vous pourrez commencer la bataille. Vous avez le choix entre trois attaques. L'attaque normale qui cible une case, l'attaque horizontale qui comprend 3 case horizontale dont le centre est la case que vous introduisez et l'attaque verticale qui comprend 3 case verticale dont le centre est aussi la case que vous introduisez. Vous avez 10 pièces par tour , une attaque normale coûte 3 pièce et une attaque horizontale ou verticale en coûte 5.
-
-Quatrième étape, une fois que vous avez utilisé vos pièces , il ne reste plus qu'a appuyer sur le bouton fin de tour.
-L'ordinateur ou le joueur adverse jouera son tour et se sera ensuite le votre . Et ainsi de suite jusqu'à la fin de la partie.
-
-Le premier à détruire la flotte adverse gagne la partie !
+1) Une fenêtre va s’ouvrir et vous avez le choix de votre mode de jeux :
+a. Seul contre l’ordinateur,
+b. Joueur contre Joueur sur le même PC,
+c. Joueur contre Joueur en réseau ;
+2) Si le bouton Placer Bateau est cliquable, placer vos bateaux en cochant une orientation et
+une taille et en indiquant une ligne et colonne de placement de votre bateau. (Vous pouvez
+aussi cliquez sur une case du plateau et les champs ligne et colonne se rempliront !) ;
+3) Si le bouton Placer Bateau n’est pas cliquable, Attendez, ce n’est tout simplement pas votre
+tour.
+4) Une fois les bateaux placés, vous pouvez attaquer. Pour attaquer cliquez sur une case du
+bateau et sélectionnez quelle attaque vous voulez appliquer. / ! \ vous n’avez que 10 pièces
+par tour et chaque attaque a un cout spécifique !
+5) Jouez jusqu’à ce qu’une fenêtre apparaisse et indique le gagnant !
 
