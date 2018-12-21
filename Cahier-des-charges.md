@@ -19,3 +19,7 @@ Nous désirons mettre en place une application qui permettra de jouer à bataill
 # L'équipe de développement du projet  : 
 Le projet à été réalisé par : Sébastien Conotte , Timothy Gilles et Alexandre Lefèvre.
 Etudiant à l'Ephec de Louvain-la-Neuve en 2 ième année de technologie de l'informatique(IT).
+
+#Conclusion : 
+
+Il est possible grâce à l'application de jouer à bataille navale contre un ordinateur et contre un autre joueur en réseau. Nous avons eu du mal avec certaines parties comme le MVC et les sockets mais malgré cela le projet répond à nos attente même si nos n'avons pas réussi à mettre en oeuvre toutes nos idées de base.
