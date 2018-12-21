@@ -1,7 +1,9 @@
 ### Différentes étapes de l'installation de l'application : 
 
 1.Télécharger l'ensemble du code fournit
+
 2.Ouvrez le fichier .jar 
+
 3.A vous de jouer
 
 ### Commencer à jouer : 
