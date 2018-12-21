@@ -26,4 +26,6 @@ L'application fonctionne maintenant dans les différents modes de jeu  : joueur 
 
 Dernière échéance de notre projet, nous avons du remettre le code complet de notre application, le diagramme UML correspondant, un exécutable pour l'application ainsi que un rapport et un  wiki complet.
 
+Nous avons structuré notre code conformément au modèle MVC pour qu'il soit plus propre et clair.
+
 
