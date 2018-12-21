@@ -7,11 +7,9 @@ Il sera possible de jouer contre l’ordinateur en console ou contre un autre jo
 # Description générale du projet :
 Pour appliquer les connaissances acquises pendant le cours de programmation en java nous avons comme objectif de programmer un jeux. Il s'agit du jeux bataille navale aussi appeler touché couler. Nous avons créer un github regroupant notre code source ainsi que notre UML et notre wiki.
 # Spécification fonctionnelles :
-
+Il y a un choix du mode de jeux, seul contre l'ordinateur, deux sur le même ordinateur et en réseau.
 ## Utilisateur :  
 Nous désirons mettre en place une application qui permettra de jouer à bataille navale contre l'ordinateur ou contre un second joueur. Il y aura donc un menu permettant de choisir le mode jeux. 
-# Spécification technique : 
-
 ## Outils utilisés  :  
 1.Eclipse
 
