@@ -19,5 +19,3 @@ Nous désirons mettre en place une application qui permettra de jouer à bataill
 # L'équipe de développement du projet  : 
 Le projet à été réalisé par : Sébastien Conotte , Timothy Gilles et Alexandre Lefèvre.
 Etudiant à l'Ephec de Louvain-la-Neuve en 2 ième année de technologie de l'informatique(IT).
-# Conclusion : 
-//expliquer erreur pendant  + code fonctionel ??
